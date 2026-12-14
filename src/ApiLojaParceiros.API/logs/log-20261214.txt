@@ -1,0 +1,103 @@
+2026-12-14 08:08:38.348 [INF] Now listening on: https://localhost:7024
+2026-12-14 08:08:38.450 [INF] Now listening on: http://localhost:5281
+2026-12-14 08:08:38.976 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 08:08:38.984 [INF] Hosting environment: Development
+2026-12-14 08:08:38.993 [INF] Content root path: C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\LojaParceiro - Copia\src\ApiLojaParceiros.API
+2026-12-14 08:08:44.150 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.html - null null
+2026-12-14 08:08:44.932 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.html - 304 null null 897.9712ms
+2026-12-14 08:08:45.019 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui.css - null null
+2026-12-14 08:08:45.033 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-14 08:08:45.024 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.js - null null
+2026-12-14 08:08:45.019 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.css - null null
+2026-12-14 08:08:45.064 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.js - 304 null null 39.346ms
+2026-12-14 08:08:45.022 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-bundle.js - null null
+2026-12-14 08:08:45.102 [INF] Request starting HTTP/1.1 GET http://localhost:5281/_vs/browserLink - null null
+2026-12-14 08:08:45.121 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-standalone-preset.js - 304 null null 88.7855ms
+2026-12-14 08:08:45.121 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui.css - 304 null null 102.8686ms
+2026-12-14 08:08:45.121 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.css - 304 null null 102.8261ms
+2026-12-14 08:08:45.158 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-bundle.js - 304 null null 136.6988ms
+2026-12-14 08:08:45.041 [INF] Request starting HTTP/1.1 GET http://localhost:5281/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 08:08:45.360 [INF] Request finished HTTP/1.1 GET http://localhost:5281/_framework/aspnetcore-browser-refresh.js - 307 0 null 319.3573ms
+2026-12-14 08:08:45.380 [INF] Request finished HTTP/1.1 GET http://localhost:5281/_vs/browserLink - 200 null text/javascript; charset=UTF-8 278.5243ms
+2026-12-14 08:08:45.607 [INF] Request starting HTTP/2 GET https://localhost:7024/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 08:08:45.670 [INF] Request finished HTTP/2 GET https://localhost:7024/_framework/aspnetcore-browser-refresh.js - 404 0 null 63.7743ms
+2026-12-14 08:08:45.697 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7024/_framework/aspnetcore-browser-refresh.js, Response status code: 404
+2026-12-14 08:08:45.779 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/v1/swagger.json - null null
+2026-12-14 08:08:45.827 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 48.2882ms
+2026-12-14 08:08:45.874 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/favicon-32x32.png - null null
+2026-12-14 08:08:45.895 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/favicon-32x32.png - 304 null null 20.7639ms
+2026-12-14 08:11:20.083 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/clientes - application/json 116
+2026-12-14 08:11:20.145 [INF] CORS policy execution successful.
+2026-12-14 08:11:20.163 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/clientes - 307 0 null 86.3262ms
+2026-12-14 08:11:20.224 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/clientes - null null
+2026-12-14 08:11:20.234 [INF] CORS policy execution successful.
+2026-12-14 08:11:20.238 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/clientes - 204 null null 14.3028ms
+2026-12-14 08:11:20.245 [INF] Request starting HTTP/2 POST https://localhost:7024/api/clientes - application/json 116
+2026-12-14 08:11:20.256 [INF] CORS policy execution successful.
+2026-12-14 08:11:20.262 [INF] Executing endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:11:20.383 [INF] Route matched with {action = "Criar", controller = "Clientes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(ApiLojaParceiros.Aplicacao.DTOs.Clientes.CriarClienteDTO, System.String, ApiLojaParceiros.Aplicacao.Features.Clientes.Comandos.CriarClienteHandler, System.Threading.CancellationToken) on controller ApiLojaParceiros.API.Controllers.ClientesController (ApiLojaParceiros.API).
+2026-12-14 08:12:49.061 [INF] Iniciando operação Adicionar no repositório Cliente.
+2026-12-14 08:12:49.247 [INF] Operação Adicionar concluída no repositório Cliente em 186 ms.
+2026-12-14 08:12:51.041 [INF] Saved 2 entities to in-memory store.
+2026-12-14 08:12:53.061 [INF] Executing CreatedAtActionResult, writing value of type 'ApiLojaParceiros.Aplicacao.DTOs.Clientes.ClienteDTO'.
+2026-12-14 08:12:53.121 [INF] Executed action ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API) in 92725.5407ms
+2026-12-14 08:12:53.124 [INF] Executed endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:12:53.134 [INF] Request finished HTTP/2 POST https://localhost:7024/api/clientes - 201 null application/json; charset=utf-8 92888.2023ms
+2026-12-14 08:12:59.694 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/clientes - application/json 116
+2026-12-14 08:12:59.702 [INF] CORS policy execution successful.
+2026-12-14 08:12:59.704 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/clientes - 307 0 null 10.3736ms
+2026-12-14 08:12:59.711 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/clientes - null null
+2026-12-14 08:12:59.717 [INF] CORS policy execution successful.
+2026-12-14 08:12:59.721 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/clientes - 204 null null 9.5275ms
+2026-12-14 08:12:59.724 [INF] Request starting HTTP/2 POST https://localhost:7024/api/clientes - application/json 116
+2026-12-14 08:12:59.733 [INF] CORS policy execution successful.
+2026-12-14 08:12:59.734 [INF] Executing endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:12:59.737 [INF] Route matched with {action = "Criar", controller = "Clientes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(ApiLojaParceiros.Aplicacao.DTOs.Clientes.CriarClienteDTO, System.String, ApiLojaParceiros.Aplicacao.Features.Clientes.Comandos.CriarClienteHandler, System.Threading.CancellationToken) on controller ApiLojaParceiros.API.Controllers.ClientesController (ApiLojaParceiros.API).
+2026-12-14 08:14:13.355 [INF] Executing CreatedAtActionResult, writing value of type 'ApiLojaParceiros.Aplicacao.DTOs.Clientes.ClienteDTO'.
+2026-12-14 08:14:13.811 [INF] Executed action ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API) in 74070.464ms
+2026-12-14 08:14:13.814 [INF] Executed endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:14:16.308 [INF] Request finished HTTP/2 POST https://localhost:7024/api/clientes - 201 null application/json; charset=utf-8 76583.8883ms
+2026-12-14 08:14:39.437 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/clientes - application/json 116
+2026-12-14 08:14:39.454 [INF] CORS policy execution successful.
+2026-12-14 08:14:39.458 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/clientes - 307 0 null 24.2714ms
+2026-12-14 08:14:39.463 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/clientes - null null
+2026-12-14 08:14:39.469 [INF] CORS policy execution successful.
+2026-12-14 08:14:39.471 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/clientes - 204 null null 7.7435ms
+2026-12-14 08:14:39.475 [INF] Request starting HTTP/2 POST https://localhost:7024/api/clientes - application/json 116
+2026-12-14 08:14:39.482 [INF] CORS policy execution successful.
+2026-12-14 08:14:39.484 [INF] Executing endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:14:39.486 [INF] Route matched with {action = "Criar", controller = "Clientes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(ApiLojaParceiros.Aplicacao.DTOs.Clientes.CriarClienteDTO, System.String, ApiLojaParceiros.Aplicacao.Features.Clientes.Comandos.CriarClienteHandler, System.Threading.CancellationToken) on controller ApiLojaParceiros.API.Controllers.ClientesController (ApiLojaParceiros.API).
+2026-12-14 08:15:12.896 [INF] Executing CreatedAtActionResult, writing value of type 'ApiLojaParceiros.Aplicacao.DTOs.Clientes.ClienteDTO'.
+2026-12-14 08:15:12.899 [INF] Executed action ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API) in 33408.7702ms
+2026-12-14 08:15:12.902 [INF] Executed endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:15:12.904 [INF] Request finished HTTP/2 POST https://localhost:7024/api/clientes - 201 null application/json; charset=utf-8 33428.8384ms
+2026-12-14 08:15:46.334 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/clientes - application/json 115
+2026-12-14 08:15:46.350 [INF] CORS policy execution successful.
+2026-12-14 08:15:46.354 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/clientes - 307 0 null 19.6645ms
+2026-12-14 08:15:46.365 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/clientes - null null
+2026-12-14 08:15:46.377 [INF] CORS policy execution successful.
+2026-12-14 08:15:46.379 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/clientes - 204 null null 14.7499ms
+2026-12-14 08:15:46.383 [INF] Request starting HTTP/2 POST https://localhost:7024/api/clientes - application/json 115
+2026-12-14 08:15:46.393 [INF] CORS policy execution successful.
+2026-12-14 08:15:46.395 [INF] Executing endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:15:46.397 [INF] Route matched with {action = "Criar", controller = "Clientes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(ApiLojaParceiros.Aplicacao.DTOs.Clientes.CriarClienteDTO, System.String, ApiLojaParceiros.Aplicacao.Features.Clientes.Comandos.CriarClienteHandler, System.Threading.CancellationToken) on controller ApiLojaParceiros.API.Controllers.ClientesController (ApiLojaParceiros.API).
+2026-12-14 08:16:33.572 [INF] Executed action ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API) in 47170.1236ms
+2026-12-14 08:16:33.577 [INF] Executed endpoint 'ApiLojaParceiros.API.Controllers.ClientesController.Criar (ApiLojaParceiros.API)'
+2026-12-14 08:16:33.621 [ERR] Erro não tratado durante a execução da requisição.
+ApiLojaParceiros.Dominio.Excecoes.ConflitoOperacaoException: A chave de idempotência já foi utilizada com outro payload.
+   at ApiLojaParceiros.Aplicacao.Idempotencia.ServicoIdempotencia.TentarObterResultadoAsync[TResult](String operacao, String chave, Object payload, CancellationToken cancellationToken) in C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\LojaParceiro - Copia\src\ApiLojaParceiros.Aplicacao\Idempotencia\ServicoIdempotencia.cs:line 50
+   at ApiLojaParceiros.Aplicacao.Features.Clientes.Comandos.CriarClienteHandler.Handle(CriarClienteCommand command, CancellationToken cancellationToken) in C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\LojaParceiro - Copia\src\ApiLojaParceiros.Aplicacao\Features\Clientes\Comandos\CriarClienteHandler.cs:line 29
+   at ApiLojaParceiros.API.Controllers.ClientesController.Criar(CriarClienteDTO dados, String chaveIdempotencia, CriarClienteHandler handler, CancellationToken cancellationToken) in C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\LojaParceiro - Copia\src\ApiLojaParceiros.API\Controllers\ClientesController.cs:line 20
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at ApiLojaParceiros.API.Middlewares.TratamentoExcecoesMiddleware.InvokeAsync(HttpContext context) in C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\LojaParceiro - Copia\src\ApiLojaParceiros.API\Middlewares\TratamentoExcecoesMiddleware.cs:line 23
+2026-12-14 08:16:33.785 [INF] Request finished HTTP/2 POST https://localhost:7024/api/clientes - 409 null application/json; charset=utf-8 47401.9532ms

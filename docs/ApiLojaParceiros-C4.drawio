@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net" modified="2026-12-14T10:42:00.000Z" agent="AI Assistant" version="24.7.17" type="device">
+  <diagram id="c4-nivel3-apilojaparceiros-v3" name="Nível 3 - Componentes (Detalhado)">
+    <mxGraphModel dx="1422" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_box" value="&lt;b&gt;ApiLojaParceiros - Diagrama de Componentes (C4 Nível 3)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px; font-weight: normal; color: #555555;&quot;&gt;Arquitetura em Camadas + CQRS (sem MediatR) + Persistência EF Core InMemory&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="800" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="parceiro" value="&lt;b&gt;Sistemas Parceiros / Clientes&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[External System / Client Apps]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Consome endpoints REST e recebe respostas serializadas em JSON (substitui View server-side).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#999999;strokeColor=#6b6b6b;fontColor=#ffffff;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="75" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="logs_fs" value="&lt;b&gt;Sistema de Arquivos (logs/)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Local File System]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Armazena arquivos de log operacionais gerados pelo pipeline HTTP.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#999999;strokeColor=#6b6b6b;fontColor=#ffffff;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="880" y="75" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="api_boundary" value="&lt;b&gt;ApiLojaParceiros.API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Container: .NET / ASP.NET Core — Processo Único em Memória]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=8 8;align=left;verticalAlign=top;spacingLeft=14;spacingTop=10;fontColor=#222222;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="1240" height="920" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_api" value="1. Camada de Apresentação — ApiLojaParceiros.API (Entrada HTTP &amp; Composição)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontColor=#475569;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="65" y="290" width="1190" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_app" value="2. Camada de Aplicação — ApiLojaParceiros.Aplicacao (Casos de Uso CQRS &amp; Contratos)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontColor=#475569;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="65" y="465" width="1190" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_dom" value="3. Camada de Domínio — ApiLojaParceiros.Dominio (Núcleo de Negócio / MVC Model)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontColor=#475569;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="65" y="660" width="560" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_inf" value="4. Camada de Infraestrutura — ApiLojaParceiros.Infraestrutura (Persistência InMemory)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontColor=#475569;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="660" width="610" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="program_di" value="&lt;b&gt;Composição &amp; Configuração&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Program.cs / appsettings.json]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Registra injeção de dependência (Handlers, Repositórios, Decoradores, DbContext InMemory) e configura pipeline.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#a6ccf5;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="85" y="325" width="270" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="controllers" value="&lt;b&gt;Controllers&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[ASP.NET Core REST Controllers]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Endpoints de Clientes, Pedidos e Produtos (MVC Controller). Recebe HTTP, aciona Handlers e retorna JSON.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="435" y="325" width="320" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="middlewares" value="&lt;b&gt;Middlewares&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[ASP.NET Core Pipeline]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Tratamento global de exceções (Excecoes do Domínio -&gt; HTTP Status) e registro de logs.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="855" y="325" width="320" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="comandos" value="&lt;b&gt;Features: Comandos&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Commands &amp; Write Handlers (Direto, s/ MediatR)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Altera estado de Clientes, Pedidos e Produtos (criação, atualização, confirmação, cancelamento, desativação).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="85" y="500" width="340" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="consultas" value="&lt;b&gt;Features: Consultas&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Queries &amp; Read Handlers (Direto, s/ MediatR)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Operações de leitura de Clientes, Pedidos e Produtos (listagem, contagem, busca por nome e ID).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="475" y="500" width="340" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="contratos" value="&lt;b&gt;Contratos (DTOs &amp; Persistência)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Interfaces &amp; Transport Models]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;DTOs de entrada/saída (Clientes, Pedidos, Produtos) e interfaces de Repositórios e Unidade de Trabalho (UoW).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="865" y="500" width="370" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="dominio_entidades" value="&lt;b&gt;Entidades, Enumeradores &amp; Exceções&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[C# Domain Model (MVC Model)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Regras de negócio puras, estados, invariantes e exceções de domínio de Clientes, Pedidos e Produtos.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="85" y="700" width="275" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="dominio_fabricas" value="&lt;b&gt;Fábricas de Domínio&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Domain Factories (Fabricas/Pedido)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Encapsula a construção consistente e complexa de agregados/entidades de Pedido.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="380" y="700" width="225" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="decoradores" value="&lt;b&gt;Decoradores de Persistência&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Decorator Pattern (Persistencia/Decoradores)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Envolve repositórios/UoW para adicionar comportamentos transversais (ex: logging, auditoria, validações).&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="675" y="700" width="265" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="repositorios" value="&lt;b&gt;Repositórios &amp; Unidade de Trabalho&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[Repositories &amp; UoW (Persistencia/Repositorios)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Implementa os contratos de persistência definidos na Aplicação para Clientes, Pedidos e Produtos.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="965" y="700" width="265" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="contexto" value="&lt;b&gt;Contexto &amp; Mapeamentos&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[EF Core DbContext &amp; Fluent API]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;DbContext (Persistencia/Contexto), mapeamentos de entidades (Mapeamentos/) e Configuracao/.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#85bbf0;strokeColor=#5d82a8;fontColor=#000000;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="815" y="855" width="285" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="db_inmemory" value="&lt;b&gt;Banco de Dados em Memória&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[EF Core InMemory Provider (RAM)]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Armazenamento volátil em memória (UseInMemoryDatabase) executado dentro do próprio processo da API.&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#438dd5;strokeColor=#2e6295;fontColor=#ffffff;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="805" y="1005" width="305" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_ext_1" value="Requisições REST
+[HTTPS/JSON]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.75;exitY=1.0;exitDx=0;exitDy=0;entryX=0.35;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="parceiro" target="middlewares">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="215" />
+              <mxPoint x="967" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_ext_2" value="Grava logs
+[File I/O]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.65;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="middlewares" target="logs_fs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1063" y="215" />
+              <mxPoint x="1005" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_pres_1" value="Encaminha / Trata exceções" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="middlewares" target="controllers">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_pres_2" value="Injeta Handlers" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 5;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="program_di" target="controllers">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_app_1" value="Aciona Write Handlers
+[Commands + DTOs]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1.0;exitDx=0;exitDy=0;entryX=0.65;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="controllers" target="comandos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="515" y="452" />
+              <mxPoint x="306" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_app_2" value="Aciona Read Handlers
+[Queries -&gt; DTOs]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.65;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="controllers" target="consultas">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_app_3" value="Usa interfaces UoW/Repo &amp; DTOs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.85;exitY=1.0;exitDx=0;exitDy=0;entryX=0.15;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="comandos" target="contratos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="374" y="632" />
+              <mxPoint x="921" y="632" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_app_4" value="Usa interfaces leitura &amp; DTOs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="consultas" target="contratos">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_dom_1" value="Executa regras de negócio" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.35;exitY=1.0;exitDx=0;exitDy=0;entryX=0.43;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="comandos" target="dominio_entidades">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_dom_2" value="Cria agregados de Pedido" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.6;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="comandos" target="dominio_fabricas">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="289" y="648" />
+              <mxPoint x="493" y="648" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_dom_3" value="Instancia" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dominio_fabricas" target="dominio_entidades">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_1" value="Implementa / Decora contratos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.35;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="decoradores" target="contratos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="808" y="648" />
+              <mxPoint x="995" y="648" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_2" value="Implementa interfaces" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.65;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="repositorios" target="contratos">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_3" value="Delega chamadas" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="decoradores" target="repositorios">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_4" value="Consulta e persiste entidades" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="repositorios" target="contexto">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1098" y="835" />
+              <mxPoint x="1029" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_5" value="Mapeia entidades" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 5;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="contexto" target="dominio_entidades">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223" y="908" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_inf_6" value="Lê e grava objetos
+[In-Memory / RAM]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;fontColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="contexto" target="db_inmemory">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

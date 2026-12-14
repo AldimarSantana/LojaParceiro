@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiLojaParceiros.API/ApiLojaParceiros.API.csproj" />
+    <Project Path="src/ApiLojaParceiros.Aplicacao/ApiLojaParceiros.Aplicacao.csproj" />
+    <Project Path="src/ApiLojaParceiros.Dominio/ApiLojaParceiros.Dominio.csproj" />
+    <Project Path="src/ApiLojaParceiros.Infraestrutura/ApiLojaParceiros.Infraestrutura.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ApiLojaParceiros.TestesIntegracao/ApiLojaParceiros.TestesIntegracao.csproj" />
+    <Project Path="tests/ApiLojaParceiros.TestesUnitarios/ApiLojaParceiros.TestesUnitarios.csproj" />
+  </Folder>
+</Solution>

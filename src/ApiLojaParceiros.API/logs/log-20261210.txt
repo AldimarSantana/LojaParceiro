@@ -1,0 +1,78 @@
+2026-12-10 21:29:56.052 [INF] User profile is available. Using 'C:\Users\asmat\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-10 21:29:56.499 [INF] Creating key {d9008ce7-7462-40df-8512-21588bff9cba} with creation date 2026-12-11 00:29:56Z, activation date 2026-12-11 00:29:56Z, and expiration date 2027-03-11 00:29:56Z.
+2026-12-10 21:29:56.536 [INF] Writing data to file 'C:\Users\asmat\AppData\Local\ASP.NET\DataProtection-Keys\key-d9008ce7-7462-40df-8512-21588bff9cba.xml'.
+2026-12-10 21:29:57.405 [INF] Now listening on: https://localhost:7024
+2026-12-10 21:29:57.411 [INF] Now listening on: http://localhost:5281
+2026-12-10 21:29:57.632 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 21:29:57.639 [INF] Hosting environment: Development
+2026-12-10 21:29:57.645 [INF] Content root path: C:\Estudos\PÓS GRADUAÇÃO\XP-EDUCATION\MODULO DESAFIO\src\ApiLojaParceiros.API
+2026-12-10 21:29:59.282 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.html - null null
+2026-12-10 21:29:59.859 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.html - 304 null null 598.7343ms
+2026-12-10 21:29:59.951 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.css - null null
+2026-12-10 21:29:59.954 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-bundle.js - null null
+2026-12-10 21:29:59.963 [INF] Request starting HTTP/1.1 GET http://localhost:5281/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 21:29:59.951 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui.css - null null
+2026-12-10 21:29:59.957 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/index.js - null null
+2026-12-10 21:29:59.964 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-10 21:30:00.026 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.css - 304 null null 75.5363ms
+2026-12-10 21:30:00.063 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-bundle.js - 304 null null 109.0345ms
+2026-12-10 21:30:00.035 [INF] Request finished HTTP/1.1 GET http://localhost:5281/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 72.1799ms
+2026-12-10 21:30:00.074 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui.css - 304 null null 123.9465ms
+2026-12-10 21:30:00.127 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/index.js - 304 null null 169.3837ms
+2026-12-10 21:30:00.148 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/swagger-ui-standalone-preset.js - 304 null null 184.0241ms
+2026-12-10 21:30:00.158 [INF] Request starting HTTP/1.1 GET http://localhost:5281/_vs/browserLink - null null
+2026-12-10 21:30:00.382 [INF] Request finished HTTP/1.1 GET http://localhost:5281/_vs/browserLink - 200 null text/javascript; charset=UTF-8 223.0537ms
+2026-12-10 21:30:00.502 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/v1/swagger.json - null null
+2026-12-10 21:30:00.546 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 44.2275ms
+2026-12-10 21:30:00.598 [INF] Request starting HTTP/1.1 GET http://localhost:5281/swagger/favicon-32x32.png - null null
+2026-12-10 21:30:00.625 [INF] Request finished HTTP/1.1 GET http://localhost:5281/swagger/favicon-32x32.png - 304 null null 27.5833ms
+2026-12-10 21:36:18.632 [INF] Request starting HTTP/1.1 GET http://localhost:5281/api/clientes - null null
+2026-12-10 21:36:18.661 [INF] Request finished HTTP/1.1 GET http://localhost:5281/api/clientes - 307 0 null 29.6236ms
+2026-12-10 21:36:18.814 [INF] Request starting HTTP/2 GET https://localhost:7024/api/clientes - null null
+2026-12-10 21:36:18.828 [INF] CORS policy execution successful.
+2026-12-10 21:36:19.040 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-10 21:36:19.053 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-10 21:36:19.059 [INF] Request finished HTTP/2 GET https://localhost:7024/api/clientes - 401 0 null 245.344ms
+2026-12-10 21:36:44.926 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/autenticacao/token - application/json 101
+2026-12-10 21:36:44.939 [INF] CORS policy execution successful.
+2026-12-10 21:36:44.941 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/autenticacao/token - 307 0 null 14.5855ms
+2026-12-10 21:36:44.989 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/autenticacao/token - null null
+2026-12-10 21:36:44.994 [INF] CORS policy execution successful.
+2026-12-10 21:36:44.996 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/autenticacao/token - 204 null null 7.5467ms
+2026-12-10 21:36:45.002 [INF] Request starting HTTP/2 POST https://localhost:7024/api/autenticacao/token - application/json 101
+2026-12-10 21:36:45.012 [INF] CORS policy execution successful.
+2026-12-10 21:36:45.025 [INF] Executing endpoint 'ApiLojaParceiros.API.Controllers.AutenticacaoController.GerarToken (ApiLojaParceiros.API)'
+2026-12-10 21:36:45.069 [INF] Route matched with {action = "GerarToken", controller = "Autenticacao"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GerarToken(ApiLojaParceiros.API.DTOs.Autenticacao.SolicitarTokenDTO) on controller ApiLojaParceiros.API.Controllers.AutenticacaoController (ApiLojaParceiros.API).
+2026-12-10 21:36:45.213 [INF] Executing OkObjectResult, writing value of type 'ApiLojaParceiros.API.DTOs.Autenticacao.TokenDTO'.
+2026-12-10 21:36:45.248 [INF] Executed action ApiLojaParceiros.API.Controllers.AutenticacaoController.GerarToken (ApiLojaParceiros.API) in 167.484ms
+2026-12-10 21:36:45.252 [INF] Executed endpoint 'ApiLojaParceiros.API.Controllers.AutenticacaoController.GerarToken (ApiLojaParceiros.API)'
+2026-12-10 21:36:45.255 [INF] Request finished HTTP/2 POST https://localhost:7024/api/autenticacao/token - 200 null application/json; charset=utf-8 253.4213ms
+2026-12-10 21:36:55.577 [INF] Request starting HTTP/1.1 GET http://localhost:5281/api/clientes - null null
+2026-12-10 21:36:55.586 [INF] Request finished HTTP/1.1 GET http://localhost:5281/api/clientes - 307 0 null 8.9551ms
+2026-12-10 21:36:55.594 [INF] Request starting HTTP/2 GET https://localhost:7024/api/clientes - null null
+2026-12-10 21:36:55.604 [INF] CORS policy execution successful.
+2026-12-10 21:36:55.608 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-10 21:36:55.611 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-10 21:36:55.613 [INF] Request finished HTTP/2 GET https://localhost:7024/api/clientes - 401 0 null 19.3199ms
+2026-12-10 21:36:59.528 [INF] Request starting HTTP/1.1 GET http://localhost:5281/api/clientes - null null
+2026-12-10 21:36:59.534 [INF] Request finished HTTP/1.1 GET http://localhost:5281/api/clientes - 307 0 null 6.2152ms
+2026-12-10 21:36:59.562 [INF] Request starting HTTP/2 GET https://localhost:7024/api/clientes - null null
+2026-12-10 21:36:59.567 [INF] CORS policy execution successful.
+2026-12-10 21:36:59.570 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-10 21:36:59.572 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-10 21:36:59.574 [INF] Request finished HTTP/2 GET https://localhost:7024/api/clientes - 401 0 null 12.8512ms
+2026-12-10 21:37:55.759 [INF] Request starting HTTP/1.1 POST http://localhost:5281/api/clientes - application/json 116
+2026-12-10 21:37:55.769 [INF] CORS policy execution successful.
+2026-12-10 21:37:55.771 [INF] Request finished HTTP/1.1 POST http://localhost:5281/api/clientes - 307 0 null 12.3807ms
+2026-12-10 21:37:55.778 [INF] Request starting HTTP/2 OPTIONS https://localhost:7024/api/clientes - null null
+2026-12-10 21:37:55.786 [INF] CORS policy execution successful.
+2026-12-10 21:37:55.790 [INF] Request finished HTTP/2 OPTIONS https://localhost:7024/api/clientes - 204 null null 11.5289ms
+2026-12-10 21:37:55.796 [INF] Request starting HTTP/2 POST https://localhost:7024/api/clientes - application/json 116
+2026-12-10 21:37:55.806 [INF] CORS policy execution successful.
+2026-12-10 21:37:55.809 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-10 21:37:55.810 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-10 21:37:55.813 [INF] Request finished HTTP/2 POST https://localhost:7024/api/clientes - 401 0 null 17.1107ms
